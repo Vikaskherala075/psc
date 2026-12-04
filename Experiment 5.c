@@ -1,4 +1,4 @@
-//Find out sum and average of N numbers using arrays.
+//Name : kherala vikas
 #include<stdio.h>
 int main()
 {
