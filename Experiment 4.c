@@ -1,11 +1,4 @@
-//WAP to print following patterns:
-/*  
-    *
-    **
-    ***
-    ****
-    *****
-*/
+//Name : kherala vikas
 
 #include <stdio.h>
 int main()
