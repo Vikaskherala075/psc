@@ -1,4 +1,4 @@
-Name : kherala vikas
+//Name : kherala vikas
 #include <stdio.h>
 void swap(int *a, int *b)
 {
