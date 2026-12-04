@@ -1,4 +1,4 @@
-//WAP to determine whether input num. is odd or even. Display appropriate message.
+//Name:kherala vikas
 
 #include <stdio.h>
 int main()
